@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# fc - Quick alias for Farcaster casting
+# Usage: fc [cast text] [--channel ID] [--parent HASH] [--embed URL] [--embed-cast HASH] [--embed-cast-fid FID]
+
+SCRIPT_DIR="/root/.openclaw/workspace-conductor/skills/farcaster-skill/scripts"
+CAST_SCRIPT="$SCRIPT_DIR/fc_cast.sh"
+
+# Pass through all arguments to fc_cast.sh
+"$CAST_SCRIPT" "$@"
